@@ -1,0 +1,231 @@
+{
+  "title": "Gestione pratiche dello sportello",
+  "description": "Elenco di richieste inventate con stato, scadenza e passaggi operativi per lo sportello al cittadino.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste-sportello",
+      "title": "Richieste allo sportello",
+      "description": "Panoramica delle pratiche aperte e dei relativi stati e termini.",
+      "metrics": [
+        {
+          "label": "Pratiche aperte",
+          "value": "18"
+        },
+        {
+          "label": "In istruttoria",
+          "value": "7"
+        },
+        {
+          "label": "In scadenza entro 7 giorni",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-035-101",
+          "Attestazione di residenza",
+          "18/06/2025",
+          "Ricevuta"
+        ],
+        [
+          "SP-035-102",
+          "Occupazione temporanea",
+          "19/06/2025",
+          "In istruttoria"
+        ],
+        [
+          "SP-035-103",
+          "Accesso agli atti",
+          "20/06/2025",
+          "Da integrare"
+        ],
+        [
+          "SP-035-104",
+          "Iscrizione al servizio Nubi",
+          "21/06/2025",
+          "In istruttoria"
+        ],
+        [
+          "SP-035-105",
+          "Concessione sala Vela",
+          "22/06/2025",
+          "Pronta per esito"
+        ],
+        [
+          "SP-035-106",
+          "Segnalazione illuminazione",
+          "23/06/2025",
+          "Ricevuta"
+        ],
+        [
+          "SP-035-107",
+          "Attestazione di residenza",
+          "24/06/2025",
+          "In istruttoria"
+        ],
+        [
+          "SP-035-108",
+          "Occupazione temporanea",
+          "25/06/2025",
+          "Da integrare"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "istruttoria",
+      "title": "Istruttoria e integrazioni",
+      "description": "Pratiche in lavorazione con indicazione delle verifiche ancora necessarie.",
+      "metrics": [
+        {
+          "label": "In istruttoria",
+          "value": "7"
+        },
+        {
+          "label": "In attesa di integrazione",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Ufficio assegnato",
+        "Prossima azione"
+      ],
+      "rows": [
+        [
+          "SP-035-102",
+          "Occupazione temporanea",
+          "Unità Lumo",
+          "Verifica planimetria"
+        ],
+        [
+          "SP-035-103",
+          "Accesso agli atti",
+          "Unità Vela",
+          "Richiedere periodo di ricerca"
+        ],
+        [
+          "SP-035-104",
+          "Iscrizione al servizio Nubi",
+          "Unità Nubi",
+          "Controllare disponibilità"
+        ],
+        [
+          "SP-035-107",
+          "Attestazione di residenza",
+          "Unità Lumo",
+          "Verificare documentazione"
+        ],
+        [
+          "SP-035-109",
+          "Concessione sala Vela",
+          "Unità Vela",
+          "Confermare fascia oraria"
+        ],
+        [
+          "SP-035-110",
+          "Segnalazione illuminazione",
+          "Unità Nubi",
+          "Valutare sopralluogo"
+        ],
+        [
+          "SP-035-111",
+          "Accesso agli atti",
+          "Unità Lumo",
+          "Preparare consultazione"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Ufficio assegnato",
+        "Prossima azione"
+      ]
+    },
+    {
+      "id": "scadenze",
+      "title": "Scadenze e prossimi esiti",
+      "description": "Pratiche prossime al termine o in attesa della comunicazione dell'esito.",
+      "metrics": [
+        {
+          "label": "Scadenze nei prossimi 7 giorni",
+          "value": "4"
+        },
+        {
+          "label": "Esiti da comunicare",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data scadenza",
+        "Esito previsto"
+      ],
+      "rows": [
+        [
+          "SP-035-105",
+          "Concessione sala Vela",
+          "22/06/2025",
+          "Conferma disponibilità"
+        ],
+        [
+          "SP-035-106",
+          "Segnalazione illuminazione",
+          "23/06/2025",
+          "Pianificazione intervento"
+        ],
+        [
+          "SP-035-108",
+          "Occupazione temporanea",
+          "25/06/2025",
+          "Richiesta integrativa"
+        ],
+        [
+          "SP-035-112",
+          "Attestazione di residenza",
+          "26/06/2025",
+          "Rilascio attestazione"
+        ],
+        [
+          "SP-035-113",
+          "Iscrizione al servizio Nubi",
+          "27/06/2025",
+          "Conferma iscrizione"
+        ],
+        [
+          "SP-035-114",
+          "Accesso agli atti",
+          "28/06/2025",
+          "Appuntamento di consultazione"
+        ],
+        [
+          "SP-035-115",
+          "Concessione sala Vela",
+          "29/06/2025",
+          "Comunicazione esito"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data scadenza",
+        "Esito previsto"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
